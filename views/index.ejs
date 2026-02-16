@@ -1,0 +1,22 @@
+<%- include("layout/header") %>
+    <main>
+      <form action="/atik" method="post">
+        <input
+          type="text"
+          name="pLang"
+          id=""
+          placeholder="Input Programming Language"
+        />
+        <input type="submit" value="Add Lang" />
+      </form>
+      <ul>
+        <% if(data.length > 0){ %>
+<li><%= data %></li>
+       <% }else{ %>
+
+       <% } %>
+        
+      </ul>
+    </main>
+   
+<%- include("layout/footer") %>
